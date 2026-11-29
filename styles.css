@@ -130,7 +130,6 @@ section.band .content { margin-top: 2.5rem; }
 .rate .price small { font-family: var(--font-sans); font-size: 1rem; font-weight: 500; text-transform: none; color: var(--c-muted); letter-spacing: 0; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--c-line); }
 table { width: 100%; border-collapse: collapse; }
-table.wide { min-width: 36rem; } /* the 6-column examples scroll sideways on phones */
 caption { text-align: left; padding: 1rem; color: var(--c-muted); caption-side: bottom; font-size: 0.875rem; border-top: 1px solid var(--c-line); }
 th, td { padding: 0.75rem 0.625rem; text-align: left; border-bottom: 1px solid var(--c-line); vertical-align: top; }
 thead th { background: var(--c-surface-2); color: var(--c-muted); }
@@ -161,7 +160,6 @@ h2 .tag { margin-left: 1rem; font-family: var(--font-sans); font-size: 0.75rem; 
 
 /* ---------- terms ---------- */
 .terms { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; max-width: 52rem; }
-.terms > div { min-width: 0; } /* a wide table scrolls inside its box instead of widening the page */
 .terms h3 { margin: 0 0 0.75rem; font-size: 1.75rem; }
 .terms ul { margin: 0; padding-left: 1.25rem; color: var(--c-muted); display: grid; gap: 0.5rem; }
 .terms li strong { color: var(--c-ink); }
