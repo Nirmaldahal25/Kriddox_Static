@@ -12,8 +12,9 @@ kriddox-site/
   robots.txt, sitemap.xml   for search engines (update <lastmod> in sitemap.xml after content changes)
   assets/
     logo-76.png, logo-152.png   header logo (76 px, the size chosen in Brand; 152 px for sharp screens)
-    logo-original.png           the uploaded logo (structured-data logo)
-    og-image.png                1200 × 630 link-preview image (full logo on the dark background)
+    logo-original.png           the uploaded logo (transparent; source for the images below)
+    logo-square.png             1080 × 1080 full logo on the dark background (structured-data logo; Google result thumbnail)
+    og-image.png                1200 × 630 link-preview image; the logo sits inside the centre square so square crops keep all of it
     favicon-48/96/192.png, apple-touch-icon.png   the "KD" mark on the dark background
     games/*.svg                  placeholder covers (see below)
 ```
