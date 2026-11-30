@@ -8,15 +8,18 @@ Plain HTML + CSS: **no JavaScript, no build step, no server code**. It works on 
 kriddox-site/
   index.html        the page
   styles.css        the look (colours: the design tokens with Kriddox's primary #748cd2)
+  favicon.ico       tab/search icon fallback (16, 32, 48 px); must stay at the site root
+  robots.txt, sitemap.xml   for search engines (update <lastmod> in sitemap.xml after content changes)
   assets/
     logo-76.png, logo-152.png   header logo (76 px, the size chosen in Brand; 152 px for sharp screens)
-    logo-original.png           the uploaded logo (link previews)
-    favicon-64.png, apple-touch-icon.png
+    logo-original.png           the uploaded logo (structured-data logo)
+    og-image.png                1200 × 630 link-preview image (full logo on the dark background)
+    favicon-48/96/192.png, apple-touch-icon.png   the "KD" mark on the dark background
     games/*.svg                  placeholder covers (see below)
 ```
 
 ## Publish
-Upload the whole folder's contents (`index.html`, `styles.css`, `assets/`) to your site's web root (for cPanel: `public_html/`). Open the domain: done.
+Upload the whole folder's contents (`index.html`, `styles.css`, `favicon.ico`, `robots.txt`, `sitemap.xml`, `assets/`) to your site's web root (for cPanel: `public_html/`). Open the domain: done.
 
 Preview locally: open `index.html` in a browser, or run `python3 -m http.server 8000` in this folder and open http://localhost:8000.
 
@@ -37,5 +40,8 @@ Cards are square: square images work best, at least 600 × 600 px so they stay s
 ## Content sources
 - **Prices and terms:** `Gaming_Pricing.docx`, the "Rs. 300 per hour (2 people)" table (1 person Rs. 200 per hour). Its heading line in the document says 1 person Rs. 180 and extra 30 minutes Rs. 90; the table (Rs. 200, + Rs. 100) is used here.
 - **Map:** https://maps.app.goo.gl/XE9mH6G3C2X2XxjT8 → 27.715633, 85.346683 (keyless Google Maps embed, same as the GHMS public site).
-- **Address and contact details** are not shown because none are set for Kriddox yet; add them in the "Visit" section.
+- **Phone:** 986-0001690 (Visit section "Call" button, and `telephone` in the structured data; shown in one place only). 
+- **Opening hours:** every day 09:00–20:00, from the Google Business Profile (the facts strip under the hero, the Visit section, and `openingHoursSpecification` in the structured data). If the hours change, update all three and the Business Profile together.
+- **Instagram:** https://www.instagram.com/kriddox_gaming (highlighted "Follow" button in the footer, and `sameAs` in the structured data). Add other social profiles to `sameAs` too.
+- A street address is not set yet; add it in the "Visit" section and the structured data.
 - The footer year is written in the page (`© 2026`); update it each year.
