@@ -3,27 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <!-- No scripts at all; only our files, Google Fonts and the Google Maps embed may load. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'none'">
+  <!-- Only our own files, Google Fonts and the Google Maps embed may load. The single script (assets/ps5/ps5.js) draws the 3D PS5 after the page has loaded. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <!-- Search snippet: the title and description show in Google results, not on the page. Keep the title under ~60 characters and the description under ~160. -->
-  <title>Kriddox Gaming — PS5 gaming lounge in Chabahil, Kathmandu</title>
-  <meta name="description" content="Best gaming station in Chabahil, near Gaurighat, Kathmandu. Spend some time on PS5: GTA VI, EA SPORTS FC, Tekken 8, Forza. From Rs. 200/hour. Open daily 9–8.">
+  <title>Kriddox: Best PS5 Game Zone in Chabahil, Kathmandu</title>
+  <meta name="description" content="PlayStation 5 game zone in Chabahil, near Gaurighat, Kathmandu. GTA VI, EA SPORTS FC, Tekken 8, Forza. From Rs. 200/hour for 1 player, Rs. 300 for 2. Open daily 9 AM–8 PM.">
   <link rel="canonical" href="https://www.kriddox.com/">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#0b0d10">
+  <meta name="theme-color" content="#140f1a">
   <!-- Link previews (Facebook, WhatsApp, Messenger, X). Image URLs must be absolute. -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kriddox">
   <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://www.kriddox.com/">
-  <meta property="og:title" content="Kriddox Gaming — PS5 gaming lounge in Chabahil, Kathmandu">
+  <meta property="og:title" content="Kriddox: Best PS5 Game Zone in Chabahil, Kathmandu">
   <meta property="og:description" content="Gaming station and entertainment near Gaurighat. Rs. 200 per hour for 1 person, Rs. 300 per hour for 2 people. GTA VI, EA SPORTS FC, Tekken 8, Forza Horizon.">
   <meta property="og:image" content="https://www.kriddox.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Kriddox Gaming logo">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kriddox: Best PS5 Game Zone in Chabahil, Kathmandu">
+  <meta name="twitter:description" content="PlayStation 5 game zone near Gaurighat, Chabahil. Rs. 200/hour for 1 player, Rs. 300 for 2. Open daily 9 AM–8 PM.">
+  <meta name="twitter:image" content="https://www.kriddox.com/assets/og-image.png">
+  <!-- Local signals: region, place and coordinates (Google ignores most of these, other engines and apps still read them). -->
+  <meta name="geo.region" content="NP-BA">
+  <meta name="geo.placename" content="Chabahil, Kathmandu">
+  <meta name="geo.position" content="27.715633;85.346683">
+  <meta name="ICBM" content="27.715633, 85.346683">
+  <meta name="author" content="Kriddox Gaming">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <!-- Icons: Google Search wants a square icon in a multiple of 48 px; /favicon.ico is the fallback crawlers try first. -->
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="assets/favicon-48.png" sizes="48x48" type="image/png">
@@ -32,33 +42,246 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700&family=JetBrains+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Chivo:wght@400;700;900&display=swap">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "EntertainmentBusiness",
-    "@id": "https://www.kriddox.com/#business",
-    "name": "Kriddox Gaming",
-    "alternateName": "Kriddox",
-    "description": "Gaming station and entertainment lounge in Chabahil, near Gaurighat, Kathmandu. Spend some time on PS5 setups for one or two players: GTA VI, EA SPORTS FC, Tekken 8 and Forza Horizon.",
-    "slogan": "Best gaming arena in Chabahil, Gaurighat area",
-    "url": "https://www.kriddox.com/",
-    "logo": "https://www.kriddox.com/assets/logo-square.png",
-    "image": ["https://www.kriddox.com/assets/logo-square.png", "https://www.kriddox.com/assets/og-image.png"],
-    "telephone": "+977-9860001690",
-    "sameAs": ["https://www.instagram.com/kriddox_gaming"],
-    "openingHoursSpecification": [{
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "09:00",
-      "closes": "20:00"
-    }],
-    "address": { "@type": "PostalAddress", "streetAddress": "Chabahil, near Gaurighat", "addressLocality": "Kathmandu", "addressCountry": "NP" },
-    "geo": { "@type": "GeoCoordinates", "latitude": 27.715633, "longitude": 85.346683 },
-    "hasMap": "https://maps.google.com/?cid=13315798215542597847",
-    "priceRange": "Rs. 200–300 per hour",
-    "currenciesAccepted": "NPR"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.kriddox.com/#website",
+        "url": "https://www.kriddox.com/",
+        "name": "Kriddox Gaming",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://www.kriddox.com/#business"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://www.kriddox.com/#webpage",
+        "url": "https://www.kriddox.com/",
+        "name": "Kriddox: Best PS5 Game Zone in Chabahil, Kathmandu",
+        "isPartOf": {
+          "@id": "https://www.kriddox.com/#website"
+        },
+        "about": {
+          "@id": "https://www.kriddox.com/#business"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.kriddox.com/assets/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "inLanguage": "en",
+        "dateModified": "2026-12-01",
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [
+            "#hero-title",
+            "#hero-lead",
+            "#faq"
+          ]
+        }
+      },
+      {
+        "@type": "EntertainmentBusiness",
+        "@id": "https://www.kriddox.com/#business",
+        "name": "Kriddox Gaming",
+        "alternateName": [
+          "Kriddox",
+          "Kriddox Gaming Station",
+          "Kriddox PS5 Game Zone"
+        ],
+        "description": "PlayStation 5 game zone and gaming lounge in Chabahil, near Gaurighat, Kathmandu. Setups for one or two players with GTA VI, EA SPORTS FC, Tekken 8 and Forza Horizon, paid by the hour.",
+        "slogan": "Best gaming arena in Chabahil, Gaurighat area",
+        "url": "https://www.kriddox.com/",
+        "logo": "https://www.kriddox.com/assets/logo-square.png",
+        "image": [
+          "https://www.kriddox.com/assets/logo-square.png",
+          "https://www.kriddox.com/assets/og-image.png"
+        ],
+        "telephone": "+977-9860001690",
+        "sameAs": [
+          "https://www.instagram.com/kriddox_gaming",
+          "https://maps.app.goo.gl/XE9mH6G3C2X2XxjT8"
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Sunday",
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          }
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Chabahil, near Gaurighat",
+          "addressLocality": "Kathmandu",
+          "addressRegion": "Bagmati",
+          "addressCountry": "NP"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 27.715633,
+          "longitude": 85.346683
+        },
+        "hasMap": "https://maps.google.com/?cid=13315798215542597847",
+        "areaServed": [
+          {
+            "@type": "Place",
+            "name": "Chabahil"
+          },
+          {
+            "@type": "Place",
+            "name": "Gaurighat"
+          },
+          {
+            "@type": "City",
+            "name": "Kathmandu"
+          }
+        ],
+        "knowsAbout": [
+          "PlayStation 5",
+          "PS5 gaming",
+          "GTA VI",
+          "EA SPORTS FC",
+          "Tekken 8",
+          "Forza Horizon"
+        ],
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "PlayStation 5 consoles",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Setups for 1 or 2 players",
+            "value": true
+          }
+        ],
+        "priceRange": "Rs. 200–300 per hour",
+        "currenciesAccepted": "NPR",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "PS5 gaming sessions",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": "PS5 session, 1 person",
+              "priceCurrency": "NPR",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": 200,
+                "priceCurrency": "NPR",
+                "unitCode": "HUR",
+                "unitText": "hour"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "PS5 session, 2 people",
+              "priceCurrency": "NPR",
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "price": 300,
+                "priceCurrency": "NPR",
+                "unitCode": "HUR",
+                "unitText": "hour"
+              }
+            },
+            {
+              "@type": "Offer",
+              "name": "3-hour happy hour package, 1 person",
+              "price": 550,
+              "priceCurrency": "NPR"
+            },
+            {
+              "@type": "Offer",
+              "name": "3-hour happy hour package, 2 people",
+              "price": 750,
+              "priceCurrency": "NPR"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.kriddox.com/#faq",
+        "isPartOf": {
+          "@id": "https://www.kriddox.com/#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where is Kriddox, the PS5 game zone in Chabahil?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Kriddox is in Chabahil, near Gaurighat, Kathmandu. Use the map and the Get directions button in the Find us section."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are Kriddox’s opening hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We are open every day, 9 AM to 8 PM."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost to play PS5 at Kriddox?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1 person is Rs. 200 per hour and 2 people are Rs. 300 per hour. The minimum is 1 hour, and extra time is added in 30-minute blocks (Rs. 100 for 1 person, Rs. 150 for 2). Book 3 hours or more and the 3rd hour is happy hour: 3 hours cost Rs. 550 for 1 person and Rs. 750 for 2."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which PlayStation games can I play at Kriddox?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GTA VI, EA SPORTS FC, Tekken 8 and Forza Horizon are ready on every setup, and many more."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can two people play together on one PS5?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every setup is for one or two players. Two people pay Rs. 300 per hour."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I book a PS5 session online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Online booking is coming soon. Until then, come by or call 986-0001690 and we will set you up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I leave a 3-hour package early?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tell our staff at least 30 minutes before you leave. We recount your bill at the regular hourly rate for the time you played, and we refund the difference. The happy hour discount is part of the full package, so it is not included in the recount."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -66,139 +289,162 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="container">
-      <a class="brand display" href="#top">
-        <img src="assets/logo-76.png" srcset="assets/logo-76.png 1x, assets/logo-152.png 2x" width="76" height="76" alt="" fetchpriority="high">
-        Kriddox
-      </a>
-      <nav class="nav label-caps" aria-label="Main">
+    <div class="container bar">
+      <a class="brand" href="#top" aria-label="Kriddox Gaming, back to the top"><img src="assets/logo-header.png" width="100" height="60" alt="Kriddox Gaming" fetchpriority="high"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#prices">Prices</a>
         <a href="#games">Games</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#booking">Booking</a>
-        <a href="#terms">Terms</a>
+        <a href="#faq">Questions</a>
+        <a href="#rules">House rules</a>
         <a href="#visit">Visit</a>
+        <a class="btn btn--secondary btn--small" href="tel:+9779860001690">Call 986-0001690</a>
       </nav>
       <details class="menu">
-        <summary class="label-caps">Menu</summary>
-        <nav class="label-caps" aria-label="Main">
+        <summary>Menu</summary>
+        <nav aria-label="Main, menu">
+          <a href="#prices">Prices</a>
           <a href="#games">Games</a>
-          <a href="#pricing">Pricing</a>
-          <a href="#booking">Booking</a>
-          <a href="#terms">Terms</a>
+          <a href="#faq">Questions</a>
+          <a href="#rules">House rules</a>
           <a href="#visit">Visit</a>
+          <a href="tel:+9779860001690">Call 986-0001690</a>
         </nav>
       </details>
     </div>
   </header>
 
   <main id="main">
-    <!-- 01 hero -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="container">
-        <p class="index label-caps mono">01 / Kriddox</p>
-        <h1 id="hero-title" class="display">Reserve your setup. <span class="hl">Show up and play.</span></h1>
-        <p class="lead">Kriddox is a PS5 gaming lounge in Kathmandu. Setups for one or two players, simple hourly prices, and the 3rd hour is happy hour.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#pricing">See prices <span aria-hidden="true">▸</span></a>
-          <a class="btn" href="#visit">Find us</a>
-        </div>
-      </div>
-    </section>
-    <div class="container">
-      <dl class="facts">
-        <div><dt class="label-caps">Open every day</dt><dd class="tabular">9 AM – 8 PM</dd></div>
-        <div><dt class="label-caps">1 person</dt><dd class="tabular">Rs. 200 per hour</dd></div>
-        <div><dt class="label-caps">2 people</dt><dd class="tabular">Rs. 300 per hour</dd></div>
-        <div><dt class="label-caps">Happy hour</dt><dd>3 hours or more saves up to Rs. 150</dd></div>
-      </dl>
-    </div>
-
-    <!-- 02 games -->
-    <section class="band" id="games" aria-labelledby="games-title">
-      <div class="container">
-        <p class="index label-caps mono">02 / Games</p>
-        <h2 id="games-title" class="display">On the big screen</h2>
-        <p class="intro">Ready on every setup.</p>
-        <ul class="games content">
-          <li class="game"><div class="cover cover-gta6" role="presentation"></div><p>GTA VI</p></li>
-          <li class="game"><div class="cover cover-fc" role="presentation"></div><p>EA SPORTS FC</p></li>
-          <li class="game"><div class="cover cover-tekken8" role="presentation"></div><p>Tekken 8</p></li>
-          <li class="game"><div class="cover cover-forza" role="presentation"></div><p>Forza Horizon</p></li>
-          <li class="game"><div class="cover cover-more" role="presentation"></div><p>And many more</p></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 03 pricing (Gaming_Pricing.docx: the Rs. 300 per hour (2 people) table) -->
-    <section class="band surface" id="pricing" aria-labelledby="pricing-title">
-      <div class="container">
-        <p class="index label-caps mono">03 / Pricing</p>
-        <h2 id="pricing-title" class="display">Simple hourly prices</h2>
-        <p class="intro">Minimum 1 hour. Book 3 hours or more and the 3rd hour is happy hour.</p>
-        <div class="content">
-          <div class="rates">
-            <div class="rate"><p class="who label-caps">1 person</p><p class="price display tabular"><span class="cur">Rs.</span> 200 <small>/ hour</small></p></div>
-            <div class="rate"><p class="who label-caps">2 people</p><p class="price display tabular"><span class="cur">Rs.</span> 300 <small>/ hour</small></p></div>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1 id="hero-title" class="display">PS5 game zone in Chabahil, Kathmandu</h1>
+          <p class="lead" id="hero-lead">Walk in and play PS5 from Rs. 200 an hour.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#prices">See prices</a>
+            <a class="btn btn--secondary" href="https://www.google.com/maps/dir/?api=1&amp;destination=27.715633,85.346683" target="_blank" rel="noopener noreferrer">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
-          <div class="table-wrap" tabindex="0" role="region" aria-labelledby="price-table-caption">
+        </div>
+        <div class="ps5" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="glance" aria-label="Hours and rates at a glance">
+      <div class="container">
+        <dl class="score">
+          <div><dt>Open every day</dt><dd class="figure figure--lead">9 AM to 8 PM</dd></div>
+          <div><dt>1 player, per hour</dt><dd class="figure figure--answer">Rs. 200</dd></div>
+          <div><dt>2 players, per hour</dt><dd class="figure figure--lead">Rs. 300</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band" id="prices" aria-labelledby="prices-title">
+      <div class="container">
+        <div class="head">
+          <h2 id="prices-title">Pay by the hour.</h2>
+          <p class="lead">One hour minimum, then 30-minute blocks. Book three hours or more and the third hour is happy hour.</p>
+        </div>
+        <div class="price-grid">
+          <div class="well price-well">
             <table>
-              <caption id="price-table-caption">Prices in Nepali rupees. Bold prices include the happy hour offer.</caption>
+              <caption>Prices in Nepali rupees. The highlighted row includes the happy hour offer.</caption>
               <thead>
-                <tr><th scope="col" class="label-caps">Duration</th><th scope="col" class="label-caps num">1 person</th><th scope="col" class="label-caps num">2 people</th></tr>
+                <tr><th scope="col">Time</th><th scope="col" class="num key key--lead">1 player</th><th scope="col" class="num key key--answer">2 players</th></tr>
               </thead>
-              <tbody class="tabular">
+              <tbody>
                 <tr><th scope="row">1 hour (minimum)</th><td class="num">Rs. 200</td><td class="num">Rs. 300</td></tr>
                 <tr><th scope="row">1 hour 30 minutes</th><td class="num">Rs. 300</td><td class="num">Rs. 450</td></tr>
                 <tr><th scope="row">2 hours</th><td class="num">Rs. 400</td><td class="num">Rs. 600</td></tr>
                 <tr><th scope="row">2 hours 30 minutes</th><td class="num">Rs. 500</td><td class="num">Rs. 750</td></tr>
-                <tr class="offer"><th scope="row">3 hours <span class="tag label-caps">Happy hour</span></th><td class="num"><strong>Rs. 550</strong><span class="save">saves Rs. 50</span></td><td class="num"><strong>Rs. 750</strong><span class="save">saves Rs. 150</span></td></tr>
+                <tr class="cursor"><th scope="row">3 hours, happy hour</th><td class="num">Rs. 550<span class="save">saves Rs. 50</span></td><td class="num">Rs. 750<span class="save">saves Rs. 150</span></td></tr>
                 <tr><th scope="row">Each extra 30 minutes</th><td class="num">+ Rs. 100</td><td class="num">+ Rs. 150</td></tr>
               </tbody>
             </table>
           </div>
-          <ul class="notes">
-            <li><strong>Minimum booking:</strong> 1 hour.</li>
-            <li><strong>Extra time:</strong> added in 30-minute blocks, each charged at half the hourly rate.</li>
-            <li><strong>Happy hour:</strong> the 3rd hour is the happy hour. It comes with an offer.</li>
-            <li><strong>Offer package:</strong> any booking of 3 hours or more. It includes the happy hour offer.</li>
-          </ul>
+          <dl class="notes">
+            <div><dt>Minimum booking</dt><dd>1 hour.</dd></div>
+            <div><dt>Extra time</dt><dd>Added in 30-minute blocks, each charged at half the hourly rate.</dd></div>
+            <div><dt>Happy hour</dt><dd>The 3rd hour is the happy hour. It comes with an offer.</dd></div>
+            <div><dt>Offer package</dt><dd>Any booking of 3 hours or more. It includes the happy hour offer.</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <!-- 04 booking options -->
-    <section class="band" id="booking" aria-labelledby="booking-title">
+    <section class="band band--raised" id="games" aria-labelledby="games-title">
       <div class="container">
-        <p class="index label-caps mono">04 / Booking</p>
-        <h2 id="booking-title" class="display">Booking options <span class="tag label-caps">Coming soon</span></h2>
-        <p class="intro">Online booking is on its way. Until then, come by and we'll set you up.</p>
-        <ol class="options content">
-          <li class="option"><p class="step label-caps mono">Step 1</p><h3 class="display">Pick your setup</h3><p>Choose a time, how long you want to play, and 1 or 2 players.</p></li>
-          <li class="option"><p class="step label-caps mono">Step 2</p><h3 class="display">Pay in full</h3><p>A booking is confirmed once it is fully paid.</p></li>
-          <li class="option"><p class="step label-caps mono">Step 3</p><h3 class="display">Show up and play</h3><p>Bring your booking code; your setup is ready when you arrive.</p></li>
-        </ol>
+        <div class="head">
+          <h2 id="games-title">On the big screen.</h2>
+          <p class="lead">Ready on every setup.</p>
+        </div>
+        <ul class="games">
+          <li class="game"><div class="cover crt"><img src="assets/games/gta6.jpg" width="600" height="600" alt="" loading="lazy" decoding="async"></div><p>GTA VI</p></li>
+          <li class="game"><div class="cover crt"><img src="assets/games/fc.jpg" width="600" height="600" alt="" loading="lazy" decoding="async"></div><p>EA SPORTS FC</p></li>
+          <li class="game"><div class="cover crt"><img src="assets/games/tekken8.jpg" width="600" height="600" alt="" loading="lazy" decoding="async"></div><p>Tekken 8</p></li>
+          <li class="game"><div class="cover crt"><img src="assets/games/forza.jpg" width="600" height="600" alt="" loading="lazy" decoding="async"></div><p>Forza Horizon</p></li>
+          <li class="game game--more"><div class="cover cover--more"><span class="display" aria-hidden="true">And more</span></div><p>Plenty more on the shelf</p></li>
+        </ul>
       </div>
     </section>
 
-    <!-- 05 terms (Gaming_Pricing.docx: booking policies, offer packages, how time is counted) -->
-    <section class="band surface" id="terms" aria-labelledby="terms-title">
-      <div class="container">
-        <p class="index label-caps mono">05 / Terms</p>
-        <h2 id="terms-title" class="display">Terms &amp; conditions</h2>
-        <p class="intro">A few simple things that keep every session fair and fun. Questions? Just ask our staff.</p>
-        <div class="terms content">
-          <!-- Booking policies: hidden for now. Remove these comment markers to show them again.
-          <div>
-            <h3 class="display">Booking with us</h3>
-            <ul>
-              <li><strong>Book ahead:</strong> please book at least 1 hour before you want to play, so your setup is ready for you.</li>
-              <li><strong>Changed your plans?</strong> Cancel at least 1 hour before your start time and you get your money back.</li>
-              <li><strong>Your spot is yours once paid:</strong> a booking is confirmed as soon as it is fully paid.</li>
-            </ul>
+    <section class="ember" aria-labelledby="booking-title">
+      <div class="container ember__grid">
+        <h2 id="booking-title" class="display">Just walk in.</h2>
+        <div class="ember__side">
+          <p>Online booking is coming soon. Until then, come by or call and we’ll set you up.</p>
+          <a class="btn btn--ink" href="tel:+9779860001690">Call 986-0001690</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="faq" aria-labelledby="faq-title">
+      <div class="container split">
+        <div class="head">
+          <h2 id="faq-title">Before you come.</h2>
+          <p class="lead">Prices, hours, games and how it works.</p>
+        </div>
+        <div class="rows">
+          <div class="row">
+            <h3>Where is Kriddox, the PS5 game zone in Chabahil?</h3>
+            <p>Kriddox is in Chabahil, near Gaurighat, Kathmandu. Use the map and the Get directions button in the Find us section.</p>
           </div>
-          -->
+          <div class="row">
+            <h3>What are Kriddox’s opening hours?</h3>
+            <p>We are open every day, 9 AM to 8 PM.</p>
+          </div>
+          <div class="row">
+            <h3>How much does it cost to play PS5 at Kriddox?</h3>
+            <p>1 person is Rs. 200 per hour and 2 people are Rs. 300 per hour. The minimum is 1 hour, and extra time is added in 30-minute blocks (Rs. 100 for 1 person, Rs. 150 for 2). Book 3 hours or more and the 3rd hour is happy hour: 3 hours cost Rs. 550 for 1 person and Rs. 750 for 2.</p>
+          </div>
+          <div class="row">
+            <h3>Which PlayStation games can I play at Kriddox?</h3>
+            <p>GTA VI, EA SPORTS FC, Tekken 8 and Forza Horizon are ready on every setup, and many more.</p>
+          </div>
+          <div class="row">
+            <h3>Can two people play together on one PS5?</h3>
+            <p>Yes. Every setup is for one or two players. Two people pay Rs. 300 per hour.</p>
+          </div>
+          <div class="row">
+            <h3>Can I book a PS5 session online?</h3>
+            <p>Online booking is coming soon. Until then, come by or call 986-0001690 and we will set you up.</p>
+          </div>
+          <div class="row">
+            <h3>What happens if I leave a 3-hour package early?</h3>
+            <p>Tell our staff at least 30 minutes before you leave. We recount your bill at the regular hourly rate for the time you played, and we refund the difference. The happy hour discount is part of the full package, so it is not included in the recount.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--raised" id="rules" aria-labelledby="rules-title">
+      <div class="container">
+        <div class="head">
+          <h2 id="rules-title">House rules.</h2>
+          <p class="lead">A few simple things that keep every session fair and fun. Questions? Ask our staff.</p>
+        </div>
+        <div class="rules">
           <div>
-            <h3 class="display">Looking after the gear</h3>
+            <h3>Looking after the gear</h3>
             <p>Our consoles, controllers and screens are here for everyone to enjoy, so please play with care.</p>
             <ul>
               <li><strong>Accidents happen, but damage is covered by you:</strong> any physical damage to the equipment caused by a customer is paid for by that customer (repair or replacement).</li>
@@ -206,17 +452,17 @@
             </ul>
           </div>
           <div>
-            <h3 class="display">Need to leave a package early?</h3>
+            <h3>Need to leave a package early?</h3>
             <p>No problem. If you booked 3 hours or more and plans change, you only pay for the time you played:</p>
             <ul>
-              <li><strong>Let us know:</strong> tell our staff at least 30 minutes before you'd like to leave.</li>
-              <li><strong>Fair recount:</strong> we work out your bill at the regular hourly rate for the time you actually played (see below). The happy hour discount is part of the full package, so it isn't included.</li>
+              <li><strong>Let us know:</strong> tell our staff at least 30 minutes before you’d like to leave.</li>
+              <li><strong>Fair recount:</strong> we work out your bill at the regular hourly rate for the time you actually played (see below). The happy hour discount is part of the full package, so it isn’t included.</li>
               <li><strong>Money back:</strong> we refund the difference between what you paid and your new bill.</li>
-              <li><strong>Without a heads-up:</strong> if we don't hear from you 30 minutes ahead, the package stays at its full price, since your setup was held for you.</li>
+              <li><strong>Without a heads-up:</strong> if we don’t hear from you 30 minutes ahead, the package stays at its full price, since your setup was held for you.</li>
             </ul>
           </div>
           <div>
-            <h3 class="display">How we count your time</h3>
+            <h3>How we count your time</h3>
             <ul>
               <li><strong>Your first hour:</strong> any session counts as at least 1 hour.</li>
               <li><strong>After that:</strong> time is counted in 30-minute blocks, rounded up to the next block. For example, 1 hour 10 minutes counts as 1 hour 30 minutes.</li>
@@ -226,24 +472,21 @@
       </div>
     </section>
 
-    <!-- 06 visit -->
     <section class="band" id="visit" aria-labelledby="visit-title">
-      <div class="container">
-        <p class="index label-caps mono">06 / Visit</p>
-        <h2 id="visit-title" class="display">Find us</h2>
-        <p class="intro">We're in Chabahil, near Gaurighat, Kathmandu. Open every day, 9 AM to 8 PM.</p>
-        <div class="content">
-          <figure class="map">
-            <iframe title="Map showing where Kriddox is" src="https://www.google.com/maps?q=27.715633,85.346683&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-            <figcaption>
-              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
-              Kriddox
-            </figcaption>
-          </figure>
-          <div class="map-actions">
-            <a class="btn btn-primary" href="tel:+9779860001690"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.12.37 2.33.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8Z"/></svg>Call 986-0001690</a>
-            <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=27.715633,85.346683" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-            <a class="btn" href="https://maps.app.goo.gl/XE9mH6G3C2X2XxjT8" target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="container visit">
+        <figure class="map">
+          <iframe title="Map showing where Kriddox is" src="https://www.google.com/maps?q=27.715633,85.346683&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </figure>
+        <div class="visit__text">
+          <h2 id="visit-title">Find us.</h2>
+          <address>
+            <p>Chabahil, near Gaurighat,<br>Kathmandu, Nepal</p>
+            <p>Open every day, 9 AM to 8 PM</p>
+            <p><a href="tel:+9779860001690">986-0001690</a></p>
+          </address>
+          <div class="actions">
+            <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=27.715633,85.346683" target="_blank" rel="noopener noreferrer">Get directions<span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="btn btn--secondary" href="https://maps.app.goo.gl/XE9mH6G3C2X2XxjT8" target="_blank" rel="noopener noreferrer">Open in Google Maps<span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </div>
       </div>
@@ -251,25 +494,25 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div>
-        <p class="name display">Kriddox</p>
-        <p>PS5 gaming lounge, Chabahil, Kathmandu</p>
-        <a class="ig" href="https://www.instagram.com/kriddox_gaming" target="_blank" rel="noopener noreferrer">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg>
-          Follow @kriddox_gaming on Instagram<span class="sr-only"> (opens in a new tab)</span>
-        </a>
-        <p>© 2026 Kriddox</p>
+    <div class="container foot">
+      <div class="foot__id">
+        <img src="assets/logo-header.png" width="100" height="60" alt="Kriddox Gaming" loading="lazy">
+        <p>PS5 game zone in Chabahil, Kathmandu.</p>
+        <a class="ig" href="https://www.instagram.com/kriddox_gaming" target="_blank" rel="noopener noreferrer">@kriddox_gaming on Instagram<span class="visually-hidden"> (opens in a new tab)</span></a>
       </div>
       <nav aria-label="Footer">
-        <ul class="label-caps">
-          <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#booking">Booking</a></li>
-          <li><a href="#terms">Terms</a></li>
+        <ul>
+          <li><a href="#prices">Prices</a></li>
+          <li><a href="#games">Games</a></li>
+          <li><a href="#faq">Questions</a></li>
+          <li><a href="#rules">House rules</a></li>
           <li><a href="#visit">Visit</a></li>
         </ul>
       </nav>
+      <p class="foot__legal">© 2026 Kriddox. 3D model: <a href="https://sketchfab.com/3d-models/ps5-d788de3735964151a3e24fd59c0f1956" target="_blank" rel="noopener noreferrer">“PS5” by rtql8d<span class="visually-hidden"> (opens in a new tab)</span></a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
     </div>
   </footer>
+
+  <script type="module" src="assets/ps5/ps5.js"></script>
 </body>
 </html>
