@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <!-- Only our own files, Google Fonts and the Google Maps embed may load. The single script (assets/ps5/ps5.js) draws the 3D PS5 after the page has loaded. -->
+  <!-- Only our own files, Google Fonts and the Google Maps embed may load. The scripts (assets/menu.js closes the mobile menu, assets/ps5/ps5.js draws the 3D PS5) are loaded from files; inline scripts are blocked by this policy. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <!-- Search snippet: the title and description show in Google results, not on the page. Keep the title under ~60 characters and the description under ~160. -->
@@ -513,12 +513,7 @@
     </div>
   </footer>
 
-  <script>
-    // Close the mobile menu after a link inside it is chosen.
-    document.querySelectorAll('.menu a').forEach((link) => {
-      link.addEventListener('click', () => { document.querySelector('.menu').open = false; });
-    });
-  </script>
+  <script src="assets/menu.js"></script>
   <script type="module" src="assets/ps5/ps5.js"></script>
 </body>
 </html>
