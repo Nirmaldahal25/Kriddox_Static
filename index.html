@@ -513,6 +513,12 @@
     </div>
   </footer>
 
+  <script>
+    // Close the mobile menu after a link inside it is chosen.
+    document.querySelectorAll('.menu a').forEach((link) => {
+      link.addEventListener('click', () => { document.querySelector('.menu').open = false; });
+    });
+  </script>
   <script type="module" src="assets/ps5/ps5.js"></script>
 </body>
 </html>
